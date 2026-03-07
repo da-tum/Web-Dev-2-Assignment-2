@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Weather Tracker</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="title-wrapper">
+            <img src="static/img/sun.svg" alt="Sun Graphic" class="sun-graphic">
+            <h1>Async Weather Tracker</h1>
+        </div>
+    </header>
+
+    <div class="app-container">
+
+        <div class="top-section">
+            <!-- Search Card -->
+            <div class="card search-card">
+                <h2>Search City</h2>
+                <div class="search-box">
+                    <input type="text" id="cityInput" placeholder="Delhi, London" autocomplete="off">
+                    <button id="searchBtn">Search</button>
+                </div>
+
+                <h3 class="history-title">Search History</h3>
+                <div id="historyList" class="history-list">
+                    <!-- Orange tags go here -->
+                </div>
+            </div>
+
+            <!-- Weather Info Card -->
+            <div class="card weather-card">
+                <h2>Weather Info</h2>
+                <div class="weather-details" id="weatherDetails">
+                    <div class="weather-row"><span class="label">City</span><span class="val" id="valCity">--</span>
+                    </div>
+                    <div class="weather-row"><span class="label">Temp</span><span class="val" id="valTemp">--</span>
+                    </div>
+                    <div class="weather-row"><span class="label">Weather</span><span class="val"
+                            id="valWeather">--</span></div>
+                    <div class="weather-row"><span class="label">Humidity</span><span class="val"
+                            id="valHumidity">--</span></div>
+                    <div class="weather-row border-last"><span class="label">Wind</span><span class="val"
+                            id="valWind">--</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Console Card -->
+        <div class="card console-card">
+            <h2>Console – Event Loop</h2>
+            <div class="terminal" id="terminal">
+                <!-- Logs go here -->
+            </div>
+        </div>
+
+    </div>
+
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
